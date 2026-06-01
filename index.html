@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub README Generator</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Marked.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- FORM PANEL -->
+        <div class="form-panel">
+
+            <h1>README Generator</h1>
+            <p class="subtitle">Generate professional GitHub README files instantly.</p>
+
+            <div class="form-group">
+                <label>Project Name</label>
+                <input type="text" id="projectName" placeholder="Project name">
+            </div>
+
+            <div class="form-group">
+                <label>Short Description</label>
+                <textarea id="description" rows="3"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Tech Stack (comma separated)</label>
+                <input type="text" id="techStack" placeholder="Enter tech stack">
+            </div>
+
+            <div class="form-group">
+                <label>Features (one per line)</label>
+                <textarea id="features" rows="5"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Installation Steps (one per line)</label>
+                <textarea id="installation" rows="5"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Usage Instructions</label>
+                <textarea id="usage" rows="4"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Author Name</label>
+                <input type="text" id="authorName">
+            </div>
+
+            <div class="form-group">
+                <label>GitHub Profile URL</label>
+                <input type="text" id="githubUrl">
+            </div>
+
+            <div class="form-group">
+                <label>License</label>
+                <select id="license">
+                    <option>MIT</option>
+                    <option>Apache 2.0</option>
+                    <option>GPL 3.0</option>
+                    <option>None</option>
+                </select>
+            </div>
+
+            <div class="button-group">
+                <button id="copyBtn">Copy Markdown</button>
+                <button id="downloadBtn">Download README.md</button>
+            </div>
+
+            <span id="copyMessage"></span>
+
+        </div>
+
+        <!-- PREVIEW PANEL -->
+        <div class="preview-panel">
+            <h2>Live Preview</h2>
+            <div id="preview"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

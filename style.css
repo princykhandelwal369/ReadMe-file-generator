@@ -1,0 +1,191 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    background: #0f1117;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.form-panel,
+.preview-panel {
+    flex: 1;
+    padding: 30px;
+}
+
+/* =========================
+   FORM PANEL
+========================= */
+
+.form-panel {
+    background: #151922;
+    border-right: 1px solid #2a3040;
+}
+
+h1 {
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #9ca3af;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #30384b;
+    border-radius: 10px;
+    background: #1c2130;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #4f8cff;
+    box-shadow: 0 0 12px rgba(79, 140, 255, 0.3);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    flex: 1;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#copyBtn {
+    background: #4f8cff;
+    color: white;
+}
+
+#downloadBtn {
+    background: #1f2937;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+#copyMessage {
+    display: inline-block;
+    margin-top: 12px;
+    color: #22c55e;
+    font-weight: 600;
+}
+
+/* =========================
+   PREVIEW PANEL
+========================= */
+
+.preview-panel {
+    background: #10131c;
+    overflow-y: auto;
+}
+
+.preview-panel h2 {
+    margin-bottom: 20px;
+}
+
+#preview {
+    background: #171b25;
+    padding: 25px;
+    border-radius: 12px;
+    line-height: 1.7;
+    border: 1px solid #2a3040;
+}
+
+/* Markdown Styling */
+
+#preview h1,
+#preview h2,
+#preview h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+#preview ul {
+    padding-left: 20px;
+}
+
+#preview code {
+    background: #222937;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+#preview pre {
+    background: #0d1117;
+    padding: 15px;
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+#preview a {
+    color: #58a6ff;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .form-panel {
+        border-right: none;
+        border-bottom: 1px solid #2a3040;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+}
