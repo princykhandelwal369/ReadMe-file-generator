@@ -3,6 +3,9 @@
 A modern, browser-based GitHub README Generator that helps developers create professional README files in seconds. Fill out a simple form, preview the generated README in real time, and export it instantly as a .md file.
 This ReadMe file is also generated using this project
 
+<img width="1440" height="745" alt="Screenshot 2026-06-05 at 10 38 58 PM" src="https://github.com/user-attachments/assets/d16a66fb-e379-404a-a6c1-32e4ec0f6c58" />
+
+
 ## Tech Stack
 
 - HTML5
